@@ -1,0 +1,8 @@
+# /etc/pyserver/servers.yaml
+
+servers:
+  - directory: /var/www/site1
+    port: 8000
+
+  - directory: /var/www/site2
+    port: 8001
